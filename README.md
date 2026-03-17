@@ -1,4 +1,4 @@
-# Excel Dashboard Project – Data Analysis 
+## Excel Dashboard Project – Data Analysis 
 
 # Project Overview 
 This project demonstrates an interactive Excel dashboard built from a cleaned dataset. 
@@ -51,3 +51,5 @@ The dashboard is designed for analytical reporting and is fully interactive.
 
 ## Contact / Author 
  • Nkosinathi Hlophe 
+Download the full dashboard and analysis here:
+[Sales_Table_Pivots_Dashboard_.xlsx](https://github.com/user-attachments/files/26045972/Sales_Table_Pivots_Dashboard_.xlsx)
